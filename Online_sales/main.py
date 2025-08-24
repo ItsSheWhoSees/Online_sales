@@ -1,5 +1,6 @@
 from product import Product
 from product_manager import ProductManager
+from klase import Cart
 
 pm = ProductManager()
 
@@ -13,3 +14,12 @@ pm.total_value()
 
 pm.remove_product()
 pm.show_products()
+
+my_cart = Cart()
+my_cart.add_to_cart(pm.products[0])  
+my_cart.add_to_cart(pm.products[1])  
+my_cart.add_to_cart(pm.products[2])  
+my_cart.show_cart()
+my_cart.total_cart_value()
+
+
