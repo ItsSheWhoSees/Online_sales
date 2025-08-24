@@ -30,6 +30,7 @@
 9) Git status 
 ![alt text](image-9.png)
 
-
+10) Dodata klasa Cart i relevantne metode 
+![alt text](image-10.png)
 
 
