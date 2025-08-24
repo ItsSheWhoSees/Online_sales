@@ -22,4 +22,14 @@
 
 7) Faza 4: Dodavanje funkcionalnosti
 ![alt text](image-6.png)
+ **Dodata metoda**
+ ![alt text](image-7.png)
+8) Grane merged 
+
+![alt text](image-8.png)
+9) Git status 
+![alt text](image-9.png)
+
+
+
 
