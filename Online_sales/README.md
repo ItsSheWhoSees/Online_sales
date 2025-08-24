@@ -32,5 +32,7 @@
 
 10) Dodata klasa Cart i relevantne metode 
 ![alt text](image-10.png)
+11) Zavrsna faza - promene imena i kolicine pred spajanje sa glavnom granom 
+![alt text](image-11.png)
 
 
