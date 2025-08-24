@@ -26,4 +26,15 @@ class ProductManager:
             print(f"Total value  {product.name}: {product_value} RSD")
         print("Total for all: ", total)    
         return total
+    
+    def remove_product(self):
+        n = input ("Unesite proizvod koji hocete da izbacite iz inventara: ")
+        for product in self.products:
+            if product.name == n:
+                self.products.remove(product)
+                print(f"Proizvod {n} je uklonjen iz inventara")
+                return
+            else:
+                print(f"Proizvod {n} nije pronadjen u inventaru")
 
+                

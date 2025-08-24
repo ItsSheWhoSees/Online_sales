@@ -16,4 +16,10 @@
 5) After 3rd task of creating main.py
 ![alt text](image-4.png)
 
+6) First commit 
+![alt text](image-5.png)
+
+
+7) Faza 4: Dodavanje funkcionalnosti
+![alt text](image-6.png)
 
