@@ -21,5 +21,9 @@ class ProductManager:
         """Showing all products: price * quantity"""
         total = 0
         for product in self.products:
-            total += product.price * product.quantity 
-            
+            product_value =  product.price * product.quantity 
+            total += product_value
+            print(f"Total value  {product.name}: {product_value} RSD")
+        print("Total for all: ", total)    
+        return total
+
